@@ -45,4 +45,4 @@ Turning financial data into decisions — through predictive modeling, SQL analy
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/haroonchishti) — haroonhaquechishti@gmail.com — Dearborn, MI
+[LinkedIn](https://linkedin.com/in/haroonchishti) — haroonhaquechishti@gmail.com — Ann Arbor, MI
