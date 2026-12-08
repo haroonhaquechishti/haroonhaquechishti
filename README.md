@@ -43,14 +43,6 @@ Turning financial data into decisions — through predictive modeling, SQL analy
 
 ---
 
-## Currently Working On
-
-- Microsoft Power BI Data Analyst Professional Certificate (Microsoft, Coursera)
-- IBM SQL for Data Science with Python (IBM, Coursera)
-- Programming for Everybody — Python (University of Michigan, Coursera)
-
----
-
 ## Connect
 
 [LinkedIn](https://linkedin.com/in/haroonchishti) — haroonhaquechishti@gmail.com — Dearborn, MI
